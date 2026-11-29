@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kkfir13/valuedge",
   "title": "ValuEdge MCP — Stock Valuation, Screener & Portfolio Research",
-  "description": "Stock valuations, fundamentals, bounded screens, and OAuth-enabled portfolio research.",
-  "version": "1.1.0",
+  "description": "Stock valuation, screening, portfolio research, trading journals and historical backtesting.",
+  "version": "1.1.1",
   "repository": {
     "url": "https://github.com/kkfir13/valuedge-mcp",
     "source": "github"
@@ -12,6 +12,14 @@
     {
       "type": "streamable-http",
       "url": "https://valuedge.app/mcp"
+    }
+  ],
+  "websiteUrl": "https://valuedge.app/connect",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kkfir13/valuedge-mcp/main/assets/valuedge-400.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
     }
   ]
 }

@@ -8,7 +8,7 @@ Connect **ValuEdge** to Claude and other compatible AI assistants through the re
 
 > **Research, not brokerage trading.** Valuation outputs are model estimates, not price guarantees or buy/sell recommendations. Some account-management tools can change your own ValuEdge watchlist or manual portfolio records **only with the appropriate OAuth authorization and explicit user request/confirmation**. They do **not** place orders, move funds, or edit broker-synced transactions. Exact access depends on the client, tool, and ValuEdge plan.
 
-**Trading journal and stock backtesting:** The dedicated [ValuEdge Trading Journal & Backtesting connector](trading-journal-backtesting.md) covers FIFO realized P&L, closed trades, daily strategy backtests, and buy-and-hold comparisons through its own Claude connection.
+**Trading journal and stock backtesting:** The main MCP catalog includes trading-journal review, closed trades, daily strategy previews and backtests, and buy-and-hold comparisons. The dedicated [ValuEdge Trading Journal & Backtesting connector](trading-journal-backtesting.md) offers a focused Claude connection. Use the tools exposed by your client; OAuth, account eligibility and Research Lab limits apply.
 
 ## What can I ask ValuEdge MCP?
 
@@ -22,8 +22,25 @@ Connect **ValuEdge** to Claude and other compatible AI assistants through the re
 | Portfolio tracker and diversification | "Analyze my portfolio's concentration and fair-value coverage." | `get_my_portfolio`, `analyze_my_portfolio` |
 | Watchlist and stock alerts | "Show my watchlist and existing Smart Alerts." | `get_my_watchlist`, `get_my_smart_alerts` |
 | Dividend tracker and calendar | "Show upcoming known dividend dates and my tracked dividend information." | `get_dividend_calendar`, `get_my_dividend_tracker` |
+| Trading journal and closed trades | "Review my matched closed trades and realized P&L by currency, including missing cost-basis evidence." | `analyze_trading_performance`, `get_closed_trades` |
+| Backtesting with daily stock and ETF prices | "Preview my daily AAPL strategy, show costs and historical coverage, then ask before running the backtest." | `preview_backtest`, `run_backtest`, `get_backtest_result`, `list_saved_backtests` |
+| Strategy research | "Explore supported AAPL strategy candidates and explain the development and validation evidence." | `discover_trading_strategies` |
 
 Tool availability varies by connected client, OAuth scope, plan allowance, data coverage, and server version. **Screener results are a bounded candidate set, not an exhaustive market scan.** Technical indicators describe daily/end-of-day data rather than live intraday signals. Do not infer missing values.
+
+## Three stock screening modes
+
+| Mode | Research task | Access and coverage |
+| --- | --- | --- |
+| US valuation screening | Use valuation presets and available fair-value evidence to find supported US candidates | Existing US screening entitlement; bounded results |
+| US fundamental screening | Filter US stocks by financial metrics without an implicit fair-value or minimum-market-cap requirement | Eligible Lite, Premium or Unlimited account; paginated results |
+| International screening | Select a supported exchange or `GLOBAL` and apply supported fundamental filters | Eligible Lite, Premium or Unlimited account; market-specific data coverage |
+
+Choose the mode explicitly when the task needs fundamental or international coverage. The legacy US valuation and international modes inspect up to 60 candidates and return at most 12 rows; independent US fundamental mode has separate coverage and pagination limits. No mode guarantees an exhaustive market scan. Use the tool's returned limits, source dates and completeness flags. [Screening modes and setup](https://valuedge.app/connect/stock-screener-mcp#screening-modes).
+
+## ValuEdge Quant context
+
+Eligible, supported research responses can include **ValuEdge Quant** scores for **Safety, Quality, Value, Growth and Momentum**, plus a weighted **Opportunity Score**. Include the returned score date and coverage; missing scores are unavailable evidence, not zero. This context can accompany supported valuation, fundamental, technical and comparison responses, and eligible screening, portfolio or watchlist rows. Availability depends on the response, security and account.
 
 ## How to connect ValuEdge MCP
 
@@ -80,7 +97,7 @@ The Cline command above was checked with CLI 3.0.74 **for configuration generati
 Yes. Use ValuEdge's compatible Claude connection to request supported fair-value estimates, model assumptions, fundamentals, and comparisons. Estimates are model-dependent and access may require ValuEdge sign-in.
 
 ### Can I use a stock screener from an AI assistant?
-Yes, when the `screen_stocks` tool is available to your authenticated connection and plan. It screens a bounded supported US-listed candidate set; it does not represent every available stock.
+Yes, when `screen_stocks` is available to your authenticated connection and plan. Choose US valuation screening, independent US fundamental screening, or an explicit supported international market. Free and signup Trial retain the existing US allowance; fundamental and international screening require an eligible Lite, Premium or Unlimited account. Coverage and result limits differ by mode.
 
 ### Do I need a brokerage account or API key?
 A brokerage link is not required to research public companies. No API key needs to be copied. ValuEdge OAuth is needed for private account data and other metered tools.
