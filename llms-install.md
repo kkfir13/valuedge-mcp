@@ -31,11 +31,11 @@ The equivalent entry in Cline's `cline_mcp_settings.json` is:
 }
 ```
 
-Do not add an API key or bearer token. Public stock research can be requested without signing in. When private ValuEdge account information is requested, complete the ValuEdge sign-in flow shown by the client. Authentication is tied to the ValuEdge user who authorizes the connection.
+No API key needs to be copied. Public security lookup can be available before sign-in; metered stock research and private account tools require ValuEdge OAuth and the applicable account allowance. Complete the ValuEdge sign-in flow shown by the client. Authentication is tied to the user who authorizes the connection.
 
 ## Scope and privacy
 
-The current ValuEdge MCP connection is read-only. It does not place/cancel trades, transfer funds, change holdings, edit watchlists, modify Smart Alerts, or modify the ValuEdge account.
+ValuEdge retrieves investment research and authorized account data. Where exposed by the client and permitted by the user's OAuth scopes, separately permissioned tools can edit watchlists, manual portfolio records or Smart Alerts monitoring after an explicit user request and any required confirmation. These tools do not place or cancel brokerage orders, transfer funds, or edit broker-synced records.
 
 Data returned by ValuEdge is shared with the connected AI provider and may be processed under that provider's terms and privacy practices.
 
