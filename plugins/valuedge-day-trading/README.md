@@ -16,7 +16,7 @@ This plugin packages four day trading skills with three ValuEdge connectors. It 
 | PDT rule | "Does the pattern day trader rule still apply to me?" | `day-trading-position-sizing` |
 | Basic journal review | "Review my closed trades this month: realized P&L by currency, matched sales and missing fees." | `day-trading-journal-review` |
 | Advanced journal review | "Compare this week with last week; show which dates were compared." | `day-trading-journal-review` |
-| Backtest | "Backtest an RSI 30/60 strategy on QQQ over 5 years with costs." | `day-trading-strategy-backtest` |
+| Backtest | "Preview a 1-year, daily, long-only QQQ RSI 30/60 backtest. Show the exact rules, fees and coverage before running." | `day-trading-strategy-backtest` |
 
 ## How it works
 
