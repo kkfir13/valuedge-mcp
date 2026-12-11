@@ -1,0 +1,41 @@
+{
+  "name": "valuedge-investing",
+  "displayName": "Investing & Stock Research by ValuEdge",
+  "version": "1.0.0",
+  "description": "Investing research for long-term investors: research a stock before you buy, find investment ideas, check fair value and margin of safety, and review your portfolio with source-dated data from ValuEdge. Research only, no trading.",
+  "author": {
+    "name": "ValuEdge",
+    "email": "hello@valuedge.app",
+    "url": "https://valuedge.app"
+  },
+  "homepage": "https://valuedge.app/connect",
+  "repository": "https://github.com/kkfir13/valuedge-mcp",
+  "license": "MIT",
+  "keywords": [
+    "investing",
+    "investing for beginners",
+    "long-term investing",
+    "value investing",
+    "dividend investing",
+    "how to invest in stocks",
+    "stock research",
+    "stock analysis",
+    "investment research",
+    "investment thesis",
+    "fundamental analysis",
+    "stock valuation",
+    "fair value",
+    "intrinsic value",
+    "margin of safety",
+    "undervalued stocks",
+    "stock screener",
+    "portfolio review",
+    "portfolio diversification",
+    "ValuEdge"
+  ],
+  "icon": "./assets/valuedge-icon.jpg",
+  "documentationUrl": "https://valuedge.app/connect",
+  "supportUrl": "https://valuedge.app/contact",
+  "privacyPolicyUrl": "https://valuedge.app/privacy",
+  "termsOfServiceUrl": "https://valuedge.app/terms"
+}
