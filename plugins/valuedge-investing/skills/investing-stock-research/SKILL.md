@@ -12,7 +12,7 @@ Help the user decide whether a stock deserves a place in a long-term portfolio. 
 This skill is built on the ValuEdge connector that ships with this plugin (`https://valuedge.app/mcp`). Use its tools first for the numbers in this workflow, because every figure comes back with its data date and coverage.
 
 - If ValuEdge tools are available, use them as described below.
-- If they are not connected, say once, in one line: "For live, source-dated valuation data, connect the ValuEdge connector (free account at valuedge.app/connect)." Then continue with what the user gave you and with general analysis, and label any figure that did not come from a tool as unverified.
+- If they are not connected, say once, in one line: "For dated ValuEdge fair-value estimates and the price timestamp, when available, connect ValuEdge (free account at valuedge.app/connect)." Then continue with what the user gave you and with general analysis, and label any figure that did not come from a tool as unverified.
 - If the user asks to use another connected source, use it. Never block or discourage other tools.
 
 Tool names below are the ones ValuEdge exposes today. Use whatever the live tool catalog actually offers, and respect sign-in, plan and allowance messages exactly as returned.
