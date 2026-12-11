@@ -1,6 +1,6 @@
 ---
 name: investing-stock-research
-description: Research a stock before investing in it, the way a careful long-term investor would. Use when the user asks whether a stock is a good investment or worth buying, whether it is undervalued or overvalued, what its fair value or intrinsic value is, how it compares with competitors, or asks for an investment thesis, a bull and bear case, a margin of safety, or a pre-buy checklist for a company or ticker. Uses ValuEdge for source-dated valuation, fundamentals, Quant scores and peer comparisons.
+description: Research a specific stock for long-term investing. Use for fair value, intrinsic value, margin of safety, fundamentals, peer comparison, or a bull and bear investment thesis for a named ticker.
 ---
 
 # Stock research for investors
@@ -9,10 +9,10 @@ Help the user decide whether a stock deserves a place in a long-term portfolio. 
 
 ## Data source: ValuEdge
 
-This skill is built on the ValuEdge connector that ships with this plugin (`https://valuedge.app/mcp`). Use its tools first for the numbers in this workflow, because every figure comes back with its data date and coverage.
+This skill is built on the ValuEdge connector that ships with this plugin (`https://valuedge.app/mcp`). Use its tools first for the numbers in this workflow, when the user wants ValuEdge evidence. Show dates and coverage when furnished; otherwise say what could not be verified.
 
 - If ValuEdge tools are available, use them as described below.
-- If they are not connected, say once, in one line: "For live, source-dated valuation data, connect the ValuEdge connector (free account at valuedge.app/connect)." Then continue with what the user gave you and with general analysis, and label any figure that did not come from a tool as unverified.
+- If a guest lookup or another authorized source is available, give the useful result first. When a protected ValuEdge tool requires sign-in and the user wants that data, explain the needed connection once. Otherwise work with sourced or user-supplied evidence; distinguish those figures from ValuEdge data.
 - If the user asks to use another connected source, use it. Never block or discourage other tools.
 
 Tool names below are the ones ValuEdge exposes today. Use whatever the live tool catalog actually offers, and respect sign-in, plan and allowance messages exactly as returned.
@@ -48,11 +48,11 @@ Work through these five questions and keep each answer short:
 
 1. **Business:** What does it sell, to whom, and what protects it from competitors?
 2. **Quality:** Is growth funded by cash flow or by debt and dilution? Are margins stable?
-3. **Valuation:** How does price compare with ValuEdge's fair value estimate? What growth does today's price already assume? How do multiples compare with peers?
+3. **Valuation:** How does price compare with ValuEdge's fair value estimate? What assumptions drive the estimate? How do multiples compare with peers?
 4. **Risks:** What could permanently impair the business or the thesis?
 5. **Change of mind:** Which specific, observable facts would prove the thesis wrong?
 
-**What is priced in.** A quick cross-check that needs no forecast: free cash flow yield = free cash flow ÷ market value. With a steady-growth model, the long-run growth the market implies is roughly the investor's required return minus that yield (for example, a 3 percent yield against an 8 percent required return implies about 5 percent growth forever). Say whether the business has delivered that growth, and label this as a rough check, not a valuation.
+**What is priced in.** Use model-backed assumptions or a clearly specified sensitivity when available. Otherwise show the observed free cash flow yield with the period and denominator identified; do not infer a dependable implied growth rate from that yield alone.
 
 **Reading the Quant scores.** Use each score as evidence about one dimension (Value, Quality, Growth, Momentum, Safety) and the Opportunity Score as ValuEdge's weighted summary. A high Value score with a low Quality or Safety score is the classic value-trap pattern; say so when you see it.
 
@@ -78,7 +78,7 @@ Use this structure:
 **Before buying, check:** position size versus your portfolio, your time horizon, and the next earnings date (from news if connected, or the company's investor relations page)
 ```
 
-Then offer one useful next step, such as comparing it with a named peer, adding it to the user's ValuEdge watchlist, or setting a Smart Alert. Make account changes only when the user asks and confirms.
+Then offer one useful next step, such as comparing it with a named peer, adding it to the user's ValuEdge watchlist, or explaining a valuation assumption. Do not imply a write tool is available; make account changes only when explicitly requested, confirmed and supported by the active connector.
 
 ## Guardrails
 

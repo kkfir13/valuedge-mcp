@@ -1,6 +1,6 @@
 ---
 name: day-trading-premarket-plan
-description: Build a day trading game plan before the market opens. Use when the user asks what is moving today, for top gainers, losers, gap ups or unusual volume, for a pre-market watchlist or morning market briefing, for key levels, support and resistance, ATR or relative volume on a ticker, why a stock is moving, or wants a written trade plan with entry, stop, target and risk for the session. Uses ValuEdge market movers, news and daily technical levels.
+description: Prepare a day trading watchlist before the open using the last completed session, dated news and daily technical levels. Use for session prep or historical movement context, not live premarket prices, gap scans or trading signals.
 ---
 
 # Pre-market day trading plan
@@ -12,7 +12,7 @@ Turn the morning's noise into a short, written plan: a few names, their levels, 
 This workflow uses two of the plugin's ValuEdge connectors: the main ValuEdge connector (`https://valuedge.app/mcp`) for daily technicals, and Stock Market News & Data (`https://valuedge.app/mcp/market-data`) for briefings, movers, quotes and news.
 
 - If connected, use the tools in the steps below.
-- If not, say once: "Connect ValuEdge (free account at valuedge.app/connect) for dated movers, news and daily levels." Then build the plan from levels the user gives you.
+- If disconnected, sketch the watchlist from levels the user supplies. Offer connection once only when they request dated ValuEdge market evidence.
 - If the user prefers another connected source, use it.
 
 **Data honesty:** ValuEdge provides daily and latest cached data, labeled with dates. It is not a live intraday feed or a scanner of pre-market ticks. Use it for preparation, and tell the user to confirm live prices and volume in their broker platform before acting.
@@ -31,13 +31,13 @@ Call `get_market_briefing` with `mode: "morning"`. Summarize in three lines: ind
 
 ### 2. Find candidates
 
-Call `get_market_movers` for `gainers`, `losers`, `unusual_volume` or `most_active`, depending on the user's style. Always state the session the ranking is from; an end-of-day ranking is not pre-market data.
+Reuse movers from the briefing if adequate; otherwise call `get_market_movers` with the relevant supported `kind` (`gainers`, `losers`, `unusual_volume` or `most_active`). Always state the session the ranking is from; an end-of-day ranking is not pre-market data.
 
 Use `get_stock_quotes` (up to eight symbols) to see the latest cached price against the prior close, and show the quote status and timestamp it returns.
 
 For each interesting name, check the catalyst with `get_stock_news` or `explain_stock_movement`. Report headlines as publisher reports, and say when timing alone cannot explain a move. No catalyst is itself a warning sign.
 
-Keep 3 to 5 names. Fewer, better-prepared names beat a long list.
+Keep up to three names unless the user requests more. Return only candidates supported by the data. If there is no same-session evidence, say so.
 
 ### 3. Map the levels
 
@@ -57,13 +57,11 @@ Use the reference close and date the tool returns. Do not invent levels the tool
 [TICKER]: [catalyst in one line] (data as of [date])
 Levels: resistance ... / support ... / prior high ... / prior low ...
 ATR: ... | Relative volume: ...
-Plan A (long or short): trigger ..., entry ..., stop ..., target 1 ..., target 2 ...
-Risk per share: ... | Reward-to-risk: ...R
-Plan B: ...
+Scenario to monitor: if the price reaches [user-supplied or tool-supported reference level], check [evidence or invalidation].
 Stand aside if: (e.g. opens inside yesterday's range on light volume, or spread is wide)
 ```
 
-Put the stop where the idea is proven wrong (beyond a level, or a fraction of ATR), never where the loss "feels OK". Use the `day-trading-position-sizing` skill to turn the stop into a share count.
+If the user supplies an entry, stop and risk budget and asks for sizing, use the position-sizing skill to explain the arithmetic rather than selecting a trade for them.
 
 ### 5. Session rules
 

@@ -1,6 +1,6 @@
 # Investing & Stock Research by ValuEdge
 
-**Investing research for long-term investors in Claude.** Research a stock before you buy it, find investment ideas with a real stock screener, check fair value and margin of safety, and review your portfolio for diversification and concentration. Every figure comes from ValuEdge with its data date, so you can check it.
+**Stock research and screening for long-term investors in Claude.** Look up a company's fair value, turn an investing idea into explicit filters, or see how much of your portfolio is tied up in a few positions. Results show data dates when available.
 
 This plugin packages four investing skills with the ValuEdge connector (`https://valuedge.app/mcp`). It is research and education. It does not place trades, move money or give personalized financial advice.
 
@@ -8,9 +8,9 @@ This plugin packages four investing skills with the ValuEdge connector (`https:/
 
 | Goal | Example prompt | Skill |
 | --- | --- | --- |
-| Research a stock before investing | "Is Microsoft a good long-term investment at today's price? Give me the bull and bear case." | `investing-stock-research` |
+| Research a stock before investing | "What is Microsoft’s fair value versus its latest available price? Show the estimate date and one key assumption." | `investing-stock-research` |
 | Fair value and margin of safety | "What is Costco's fair value and margin of safety on ValuEdge?" | `investing-stock-research` |
-| Find investment ideas | "Find undervalued quality stocks with low debt." | `investing-idea-screening` |
+| Find investment ideas | "Screen US stocks for positive margin of safety and profitability. Show the filters, coverage and up to five matches." | `investing-idea-screening` |
 | International ideas | "Screen London-listed dividend stocks." | `investing-idea-screening` |
 | Portfolio review | "Review my portfolio. Am I too concentrated?" | `investing-portfolio-checkup` |
 | Dividend income | "How much dividend income does my portfolio produce?" | `investing-portfolio-checkup` |
@@ -18,11 +18,11 @@ This plugin packages four investing skills with the ValuEdge connector (`https:/
 
 ## How it works
 
-1. Install the plugin. Claude asks you to connect ValuEdge the first time a skill needs data.
-2. Sign in with a ValuEdge account (a free account is available at [valuedge.app/connect](https://valuedge.app/connect)). Some research uses your plan's allowance, and the tools tell you when a limit applies.
-3. Ask in plain language. Claude picks the right skill, calls ValuEdge, and shows each number with its date.
+1. Install the plugin. Try a supported ticker lookup first. Connect ValuEdge when Claude prompts for screening, private holdings or another protected tool.
+2. Sign in with a ValuEdge account (a free account is available at [valuedge.app/connect](https://valuedge.app/connect)). An account can be created for free; access and usage depend on the tool, your plan and remaining allowance.
+3. Ask in plain language. Check the price or data date and any coverage limits in the result.
 
-Without a ValuEdge connection the skills still explain methods and frameworks, and they label any figure that did not come from a tool as unverified.
+Without a ValuEdge connection the skills still explain methods and frameworks, and can work with explicitly supplied holdings or cited data without claiming it came from ValuEdge.
 
 ### Install in Claude Code
 
