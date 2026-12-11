@@ -1,0 +1,10 @@
+{
+  "valuedge": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp"
+  },
+  "valuedge-market-data": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/market-data"
+  }
+}

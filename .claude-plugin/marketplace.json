@@ -1,0 +1,24 @@
+{
+  "name": "valuedge",
+  "owner": {
+    "name": "ValuEdge",
+    "email": "hello@valuedge.app"
+  },
+  "metadata": {
+    "description": "ValuEdge plugins for Claude: investing research and day trading prep, risk and journal workflows."
+  },
+  "plugins": [
+    {
+      "name": "valuedge-investing",
+      "source": "./plugins/valuedge-investing",
+      "description": "Investing research for long-term investors: stock research, fair value, idea screening and portfolio checkups with ValuEdge.",
+      "category": "finance"
+    },
+    {
+      "name": "valuedge-day-trading",
+      "source": "./plugins/valuedge-day-trading",
+      "description": "Day trading prep, position sizing, trading journal review and strategy backtests with ValuEdge.",
+      "category": "finance"
+    }
+  ]
+}
