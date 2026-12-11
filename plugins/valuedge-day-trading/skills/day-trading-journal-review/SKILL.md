@@ -9,7 +9,7 @@ Find the few patterns that decide the user's results, and turn them into one or 
 
 ## Data source: ValuEdge Trading Journal
 
-Use the main ValuEdge connector bundled with this plugin (`https://valuedge.app/mcp`). The user signs in, and the tools read only their own account.
+Use the focused ValuEdge Trading Journal & Backtesting connector bundled with this plugin (`https://valuedge.app/mcp/trading`). The user signs in, and the tools read only their own account.
 
 - **Performance:** `analyze_trading_performance` with `breakdown` set to `overview`, `daily`, `sale_weekday` or `holding_period`, and optional `from`, `to`, `ticker` and `currency`.
 - **Closed trades:** `get_closed_trades`.

@@ -9,7 +9,7 @@ Test a trading idea on history before risking money, and read the result skeptic
 
 ## What ValuEdge can and cannot test
 
-Use the main ValuEdge connector bundled with this plugin (`https://valuedge.app/mcp`).
+Use the focused ValuEdge Trading Journal & Backtesting connector bundled with this plugin (`https://valuedge.app/mcp/trading`).
 
 - **Can:** daily-bar, long-only strategies on supported US stocks and ETFs. Signals at a completed close fill at the next session's open. Indicators include SMA, EMA, RSI, MACD, Bollinger Bands, Donchian channels, Stochastic, ATR and relative volume, plus stop loss, take profit, trailing stop and maximum holding period.
 - **Cannot:** intraday or minute-bar strategies, short selling, options or live trading.

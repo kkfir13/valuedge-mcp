@@ -9,7 +9,7 @@ Turn the morning's noise into a short, written plan: a few names, their levels, 
 
 ## Data source: ValuEdge
 
-This plugin bundles two ValuEdge connectors: the main ValuEdge connector (`https://valuedge.app/mcp`) for daily technicals, and Stock Market News & Data (`https://valuedge.app/mcp/market-data`) for briefings, movers, quotes and news.
+This workflow uses two of the plugin's ValuEdge connectors: the main ValuEdge connector (`https://valuedge.app/mcp`) for daily technicals, and Stock Market News & Data (`https://valuedge.app/mcp/market-data`) for briefings, movers, quotes and news.
 
 - If connected, use the tools in the steps below.
 - If not, say once: "Connect ValuEdge (free account at valuedge.app/connect) for dated movers, news and daily levels." Then build the plan from levels the user gives you.
@@ -67,7 +67,7 @@ Put the stop where the idea is proven wrong (beyond a level, or a fraction of AT
 
 ### 5. Session rules
 
-Finish with the user's guardrails for the day, or suggest they set them: maximum loss for the day, maximum number of trades, and a time to stop trading. Offer to log the plan so the `day-trading-journal-review` skill can compare plan with results later.
+Finish with the user's guardrails for the day, or suggest they set them: maximum loss for the day, maximum number of trades, and a time to stop trading. If the user wants to compare the plan with results later, ask them to keep a copy of the plan for that review. Do not claim the plan was saved in ValuEdge.
 
 ## Guardrails
 

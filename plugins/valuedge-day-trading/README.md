@@ -2,7 +2,7 @@
 
 **A day trading workflow for Claude: plan before the open, size every trade from its stop, review your trading journal, and backtest ideas before you risk money.** Market movers, news, daily key levels, trade history and backtests come from ValuEdge with their dates, so you can check every number.
 
-This plugin packages four day trading skills with two ValuEdge connectors. It never places orders. ValuEdge data is daily or latest cached, not a live intraday feed, so always confirm live prices in your broker.
+This plugin packages four day trading skills with three ValuEdge connectors. It never places orders. ValuEdge data is daily or latest cached, not a live intraday feed, so always confirm live prices in your broker.
 
 ## What you can ask
 
@@ -36,7 +36,8 @@ In Claude and Cowork, add it from the plugin directory once it is listed.
 
 ## Connectors this plugin uses
 
-- **ValuEdge** (`https://valuedge.app/mcp`): daily technical levels (support and resistance, ATR, relative volume, moving averages, RSI), trading journal and Research Lab backtests.
+- **ValuEdge** (`https://valuedge.app/mcp`): daily technical levels (support and resistance, ATR, relative volume, moving averages, RSI).
+- **ValuEdge Trading Journal & Backtesting** (`https://valuedge.app/mcp/trading`): review recorded trades and backtest suitable daily-bar strategies.
 - **ValuEdge Stock Market News & Data** (`https://valuedge.app/mcp/market-data`): morning briefing, market movers, quotes and dated news.
 
 ## Skills
@@ -64,7 +65,7 @@ Not yet. The Research Lab simulates daily bars, long only. The skill tests the d
 In the US, FINRA replaced it with an intraday margin rule effective June 4, 2026, and brokers may phase the change in until October 20, 2027. Check your broker's current terms.
 
 ### What does the plugin send and store?
-The plugin contains only instructions (skills) and two HTTPS connector addresses. When you use a skill, Claude sends the tickers, trade details and questions needed for that request to ValuEdge over the connectors you authorize. Journal data is read only from your own signed-in account. The plugin stores nothing and runs no scripts. See the [ValuEdge privacy policy](https://valuedge.app/privacy).
+The plugin contains only instructions (skills) and three HTTPS connector addresses. When you use a skill, Claude sends the tickers, trade details and questions needed for that request to ValuEdge over the connectors you authorize. Journal data is read only from your own signed-in account. The plugin stores nothing and runs no scripts. See the [ValuEdge privacy policy](https://valuedge.app/privacy).
 
 ## Risk disclosure
 

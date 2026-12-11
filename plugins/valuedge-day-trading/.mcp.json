@@ -6,5 +6,9 @@
   "valuedge-market-data": {
     "type": "http",
     "url": "https://valuedge.app/mcp/market-data"
+  },
+  "valuedge-trading": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/trading"
   }
 }
