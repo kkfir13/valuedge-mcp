@@ -8,6 +8,7 @@ on:
       - main
     paths:
       - server.json
+      - registry/*.json
       - .github/workflows/publish-mcp-registry.yml
 
 permissions:
@@ -31,10 +32,22 @@ jobs:
           chmod +x ./mcp-publisher
 
       - name: Validate registry schema and semantics
-        run: ./mcp-publisher validate server.json
+        run: |
+          set -euo pipefail
+          for f in server.json registry/*.json; do ./mcp-publisher validate "$f"; done
 
       - name: Authenticate as this GitHub repository via OIDC
         run: ./mcp-publisher login github-oidc
 
-      - name: Publish this repository's ValuEdge server metadata
-        run: ./mcp-publisher publish server.json
+      - name: Publish ValuEdge server metadata (skips versions already published)
+        run: |
+          set -euo pipefail
+          for f in server.json registry/*.json; do
+            name=$(jq -r .name "$f"); version=$(jq -r .version "$f")
+            enc=$(jq -rn --arg n "$name" '$n|@uri')
+            if curl -fsS -o /dev/null "https://registry.modelcontextprotocol.io/v0/servers/${enc}/versions/${version}"; then
+              echo "Skip $name $version: already published"
+            else
+              ./mcp-publisher publish "$f"
+            fi
+          done

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kkfir13/valuedge-broker-sync",
+  "title": "Broker Sync by ValuEdge",
+  "description": "Read your synced brokerage holdings and positions in ValuEdge. Read-only, no trading.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/kkfir13/valuedge-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://valuedge.app/mcp/broker-sync"
+    }
+  ],
+  "websiteUrl": "https://valuedge.app/connect",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kkfir13/valuedge-mcp/main/assets/valuedge-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ]
+}

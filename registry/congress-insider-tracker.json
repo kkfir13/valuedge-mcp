@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kkfir13/valuedge-congress-insider-tracker",
+  "title": "Congress & Insider Stock Tracker by ValuEdge",
+  "description": "Published US Congress trade disclosures and SEC Form 4 insider trades, with source dates.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/kkfir13/valuedge-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://valuedge.app/mcp/ownership"
+    }
+  ],
+  "websiteUrl": "https://valuedge.app/ownership-mcp-guide.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kkfir13/valuedge-mcp/main/assets/valuedge-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ]
+}
