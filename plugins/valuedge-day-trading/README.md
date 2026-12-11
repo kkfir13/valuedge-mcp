@@ -1,6 +1,6 @@
-# Day Trading Prep & Journal by ValuEdge
+# Trading Journal & Day Trading by ValuEdge
 
-**A day trading workflow for Claude: plan before the open, size every trade from its stop, review your trading journal, and backtest ideas before you risk money.** Market movers, news, daily key levels, trade history and backtests come from ValuEdge with their dates, so you can check every number.
+**Review the trades you already made.** See realized P&L, win rate and profit factor from matched sales, or try position-sizing math using your own entry, stop and risk budget. The plugin also supports completed-session watchlist prep and supported daily-bar, long-only backtests.
 
 This plugin packages four day trading skills with three ValuEdge connectors. It never places orders. ValuEdge data is daily or latest cached, not a live intraday feed, so always confirm live prices in your broker.
 
@@ -8,23 +8,23 @@ This plugin packages four day trading skills with three ValuEdge connectors. It 
 
 | Goal | Example prompt | Skill |
 | --- | --- | --- |
-| Morning plan | "Build my pre-market plan: what's moving and why, with levels." | `day-trading-premarket-plan` |
+| Morning plan | "Build a premarket watchlist from the last completed US session. Show the session date and dated levels." | `day-trading-premarket-plan` |
 | Key levels | "Give me support, resistance, ATR and relative volume for NVDA." | `day-trading-premarket-plan` |
-| Why a stock moved | "Why is TSLA moving today?" | `day-trading-premarket-plan` |
+| Why a stock moved | "Summarize dated evidence for TSLA’s last recorded move; separate facts from possible explanations." | `day-trading-premarket-plan` |
 | Position size | "I have 30k and risk 1%. Long AMD at 152, stop 150.40. How many shares?" | `day-trading-position-sizing` |
 | Risk-reward | "What win rate do I need at 1.5R?" | `day-trading-position-sizing` |
 | PDT rule | "Does the pattern day trader rule still apply to me?" | `day-trading-position-sizing` |
-| Journal review | "Review my trades this month. Which mistakes cost me most?" | `day-trading-journal-review` |
-| Weekly review | "Compare this week's trading with last week." | `day-trading-journal-review` |
+| Basic journal review | "Review my closed trades this month: realized P&L by currency, matched sales and missing fees." | `day-trading-journal-review` |
+| Advanced journal review | "Compare this week with last week; show which dates were compared." | `day-trading-journal-review` |
 | Backtest | "Backtest an RSI 30/60 strategy on QQQ over 5 years with costs." | `day-trading-strategy-backtest` |
 
 ## How it works
 
-1. Install the plugin. Claude asks you to connect ValuEdge the first time a skill needs data.
-2. Sign in with a ValuEdge account (free account at [valuedge.app/connect](https://valuedge.app/connect)). Journal review and backtests need an eligible plan or trial, and the tools say when a limit applies.
-3. Ask in plain language. Claude follows the skill, calls ValuEdge, and shows each number with its date.
+1. Install the plugin. Try the position-sizing example with numbers you supply, or run a basic journal review if you already have recorded trades.
+2. For journal data, connect your ValuEdge account. Basic journal analysis is available on Free with recorded trades. If you have no history, use the [trading journal setup guide](https://valuedge.app/connect/trading-journal-mcp) to import a transaction CSV or record a trade. Advanced period comparisons and full backtest runs have separate eligibility limits.
+3. For a backtest, Claude should confirm the supported strategy and dates first and disclose any plan limit. Watchlist data is dated and should not be treated as a live quote.
 
-Without a connection the skills still teach the method, do the risk math, and analyze trades you paste in.
+Without a connection, the skills can explain the method, do risk math, and summarize trades you explicitly provide without uploading them to ValuEdge.
 
 ### Install in Claude Code
 
@@ -43,7 +43,7 @@ In Claude and Cowork, add it from the plugin directory once it is listed.
 ## Skills
 
 - **day-trading-premarket-plan:** market tone, movers with catalysts, daily levels, and a written Plan A, Plan B and "stand aside" condition for 3 to 5 names.
-- **day-trading-position-sizing:** shares from account risk and stop distance, ATR-based stops, R multiples, breakeven win rate, expectancy, daily loss limits, and the 2026 change to the US pattern day trader rule.
+- **day-trading-position-sizing:** shares from account risk and stop distance, ATR-based stops, R multiples, breakeven win rate, expectancy, daily loss limits, and links to the current US margin guidance when requested.
 - **day-trading-journal-review:** win rate, profit factor, expectancy and P&L by weekday, holding time, setup and mistake, rule checks, and week-over-week comparison on your own FIFO-matched trades.
 - **day-trading-strategy-backtest:** daily-bar, long-only backtests with commission and slippage, preview before run, buy-and-hold comparison and overfitting checks.
 
@@ -59,10 +59,10 @@ No. ValuEdge returns daily and latest cached data with dates. Use it to prepare,
 No. ValuEdge cannot send orders or move money. It can record trades in your own ValuEdge journal only when you ask and confirm.
 
 ### Can I backtest intraday strategies?
-Not yet. The Research Lab simulates daily bars, long only. The skill tests the daily version of your idea and says so.
+Not yet. The Research Lab simulates daily bars, long only. A daily adaptation is a different strategy. The skill only explores it if you want that alternative.
 
 ### Is the $25,000 pattern day trader rule still in force?
-In the US, FINRA replaced it with an intraday margin rule effective June 4, 2026, and brokers may phase the change in until October 20, 2027. Check your broker's current terms.
+In the US, FINRA replaced it with an intraday margin rule effective June 4, 2026, and brokers may phase the change in until October 20, 2027. Check your broker's current terms and the [SEC investor bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/margin).
 
 ### What does the plugin send and store?
 The plugin contains only instructions (skills) and three HTTPS connector addresses. When you use a skill, Claude sends the tickers, trade details and questions needed for that request to ValuEdge over the connectors you authorize. Journal data is read only from your own signed-in account. The plugin stores nothing and runs no scripts. See the [ValuEdge privacy policy](https://valuedge.app/privacy).

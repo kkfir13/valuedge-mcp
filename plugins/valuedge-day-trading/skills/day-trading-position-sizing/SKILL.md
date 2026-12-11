@@ -1,6 +1,6 @@
 ---
 name: day-trading-position-sizing
-description: Calculate day trading and swing trading position size and risk. Use when the user asks how many shares to buy, how to size a position from a stop loss, what to risk per trade, risk-reward ratio, R multiples, breakeven win rate, expectancy, a daily loss limit, ATR-based stops, or how the pattern day trader rule and margin affect them. Shows the math step by step and uses ValuEdge ATR and levels when available.
+description: Calculate hypothetical position size, risk per share, reward-to-risk or expectancy from user-supplied inputs. Use for position-sizing math, not to select a trade, set a risk budget or determine broker margin eligibility.
 ---
 
 # Position sizing and risk for traders
@@ -9,13 +9,13 @@ Size every trade from the stop, not from conviction. Show the arithmetic so the 
 
 ## Data source: ValuEdge
 
-For ATR, support and resistance and the reference price, use `get_stock_technicals` from the ValuEdge connector bundled with this plugin. If ValuEdge is not connected, ask the user for entry, stop and ATR, and mention once: "Connect ValuEdge (valuedge.app/connect) to pull dated ATR and levels automatically." If the user prefers another source, use it.
+Do the math without a connection whenever inputs are sufficient. Use `get_stock_technicals` only if the user requests dated ATR or levels and the connector is available. Keep planned loss distinct from actual loss on a gap or partial fill.
 
 ## Core formulas
 
 Explain each number you compute.
 
-1. **Account risk per trade** = account size × risk percent. Many traders cap this at 0.5 to 1 percent; present it as a common practice, not a rule.
+1. **Account risk per trade** = account size × risk percent. Use the user's chosen risk percent or an explicitly hypothetical input.
 2. **Risk per share** = |entry − stop| + expected slippage and fees per share.
 3. **Shares** = account risk per trade ÷ risk per share, rounded down.
 4. **Position value** = shares × entry. If this exceeds buying power, reduce shares and say why.
@@ -44,7 +44,7 @@ Account 25,000; risk 1 percent = 250. Long at 50.00, stop 49.20, slippage 0.02: 
 
 ## Rules that affect day traders (US)
 
-FINRA replaced the pattern day trader rule and its 25,000 dollar minimum with an intraday margin rule (Regulatory Notice 26-10). It took effect on June 4, 2026, and brokers may phase it in until October 20, 2027, so the user's broker may still apply the old rule. Tell the user to check their broker's current terms. Outside the US, rules differ by country and broker. Margin and short selling add risk of losing more than the position.
+FINRA replaced the pattern day trader rule and its 25,000 dollar minimum with an intraday margin rule (Regulatory Notice 26-10). It took effect on June 4, 2026, and brokers may phase it in until October 20, 2027, so the user's broker may still apply the old rule. Cite the [SEC investor bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/margin) when discussing this transition. Tell the user to check their broker's current terms. Outside the US, rules differ by country and broker. Margin and short selling add risk of losing more than the position.
 
 ## Logging risk
 
