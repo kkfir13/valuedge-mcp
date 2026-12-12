@@ -1,4 +1,4 @@
 # Original playbook template
 Version / date; research objective; universe; timeframe; setup; exact data and rule predicates; confirmation timing; invalidation; hypothetical risk inputs; execution model if testing; event exclusions; evidence fields; no-action criteria; review cadence; what would cause revision.
 Record rule changes as new hypotheses. Do not rewrite past rules to make prior results look better. For retrospective comparisons label the rule version available at the time; otherwise call it retrospective comparison only.
-Reference: Alexander Elder, The New Trading for a Living, https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-new-trading-for-a-living-978-1-118-44392-7, and Brett Steenbarger, https://onlinelibrary.wiley.com/doi/book/10.1002/9781119197669, as educational context for record keeping and improvement exercises.
+References for record keeping and improvement exercises: Alexander Elder, The New Trading for a Living, and Brett Steenbarger, The Daily Trading Coach.

@@ -53,6 +53,15 @@ Screening is bounded and actual modes depend on the available tool schema. Marke
 
 If a real plan or quota limit prevents a requested action, the plugin explains the returned boundary and available alternatives. It never bypasses limits or treats a missing permission, connectivity failure or empty dataset as a reason to buy.
 
+## Research references
+
+- Narasimhan Jegadeesh and Sheridan Titman, [Returns to Buying Winners and Selling Losers](https://doi.org/10.1111/j.1540-6261.1993.tb04702.x) (1993).
+- David H. Bailey, Jonathan M. Borwein, Marcos López de Prado, and Qiji Jim Zhu, [The Probability of Backtest Overfitting](https://doi.org/10.21314/JCF.2016.322) (2017).
+- Van Tharp, [Trade Your Way to Financial Freedom](https://vantharpinstitute.com/product/trade-your-way-to-financial-freedom/).
+- Brett Steenbarger, [The Daily Trading Coach](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119197669).
+- Mark Douglas, [Trading in the Zone](https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/).
+- Alexander Elder, [The New Trading for a Living](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-new-trading-for-a-living-978-1-118-44392-7).
+
 ## Data and privacy
 For a requested tool call, Claude sends only the necessary symbols, filters, date windows, strategy parameters or authorized account fields to the corresponding ValuEdge connector. Data is processed by ValuEdge under its [privacy policy](https://valuedge.app/privacy) and [terms](https://valuedge.app/terms). The plugin itself has no background collection, hooks, remote instructions, local executables, credentials or memory integration. For actual transaction-history import, use ValuEdge's [portfolio import page](https://valuedge.app/portfolio?import=trading) rather than supplying secrets or file links to the plugin.
 
