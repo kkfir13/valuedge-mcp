@@ -6,7 +6,7 @@
 | Repository | https://github.com/kkfir13/valuedge-mcp |
 | Branch | main (only after merge and verification) |
 | Plugin folder | plugins/valuedge-trading-skills |
-| Version | 1.0.1 |
+| Version | 1.0.2 |
 | Display name | Trading Skills by ValuEdge |
 | Short description | Research stock trading setups, calculate risk, test historical strategies, and review trading performance with ValuEdge. |
 | Category if requested | Financial services |

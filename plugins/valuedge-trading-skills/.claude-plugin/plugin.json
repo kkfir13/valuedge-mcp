@@ -1,7 +1,7 @@
 {
   "name": "valuedge-trading-skills",
   "displayName": "Trading Skills by ValuEdge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Research stock trading setups, calculate risk, test historical strategies, and review trading performance with ValuEdge.",
   "author": {
     "name": "ValuEdge"
