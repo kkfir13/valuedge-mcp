@@ -5,6 +5,10 @@ import { readFileSync } from 'node:fs';
 const root='plugins/valuedge-trading-skills', docs='docs/claude-trading-skills';
 const connectors=JSON.parse(readFileSync(root+'/.mcp.json','utf8'));
 const map=readFileSync(docs+'/TOOL-MAPPING.md','utf8');
+const readme=readFileSync(root+'/README.md','utf8');
+const disclosures=readme.split('\n## Connected tool permissions\n')[1]?.split('\n## ',1)[0];
+assert.ok(disclosures,'Plugin README must disclose connected tool permissions');
+const disclosedTools=new Set(Array.from(disclosures.matchAll(/\x60([a-z_]+)\x60/g), match=>match[1]));
 const required=new Map();
 for(const match of map.matchAll(/\x60(valuedge-[a-z-]+):([a-z_]+)\x60/g)){
  const [,server,name]=match;
@@ -28,7 +32,12 @@ await Promise.all([...required].map(async ([server,names])=>{
  const byName=new Map(tools.map(t=>[t.name,t]));
  assert.equal(byName.size,tools.length,'Duplicate tool names');
  for(const name of names){const tool=byName.get(name);assert.ok(tool?.inputSchema?.type==='object',server+' missing '+name+' or input schema');}
+ for (const { name, annotations } of tools) {
+  if (annotations?.readOnlyHint !== true || annotations?.destructiveHint === true) {
+   assert.ok(disclosedTools.has(name), `${server}:${name} needs a disclosure in the plugin README`);
+  }
+ }
  if(server==='valuedge-screener'){const p=byName.get('screen_stocks').inputSchema.properties;console.log('Screener advertised modes:',p.screen_mode?.enum??'not exposed');}
  console.log(server+': '+names.size+' mapped tools present ('+tools.length+' advertised).');
 }));
-console.log('PASS: public MCP catalogs only. No authenticated calls or Claude host evaluation.');
+console.log('PASS: mapped tools and permission disclosures verified against public MCP catalogs.');

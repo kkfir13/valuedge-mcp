@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 const root='plugins/valuedge-trading-skills', docs='docs/claude-trading-skills';
 const read=p=>fs.readFileSync(p,'utf8'), j=p=>JSON.parse(read(p));
 const m=j(root+'/.claude-plugin/plugin.json'), mp=j('.claude-plugin/marketplace.json'), c=j(root+'/.mcp.json');
-assert.equal(m.name,'valuedge-trading-skills');assert.equal(m.version,'1.0.0');assert.equal(m.displayName,'Trading Skills by ValuEdge');assert.equal(m.keywords[0],'trading');assert.equal(new Set(m.keywords.map(x=>x.toLowerCase())).size,m.keywords.length);
+assert.equal(m.name,'valuedge-trading-skills');assert.equal(m.version,'1.0.1');assert.equal(m.displayName,'Trading Skills by ValuEdge');assert.equal(m.keywords[0],'trading');assert.equal(new Set(m.keywords.map(x=>x.toLowerCase())).size,m.keywords.length);
 assert.equal(mp.plugins.filter(p=>p.name===m.name).length,1);assert.deepEqual(mp.plugins.find(p=>p.name===m.name),{name:m.name,source:'./'+root,description:m.description,category:'finance'});
 assert.deepEqual(c,{"valuedge-screener":{"type":"http","url":"https://valuedge.app/mcp/screener"},"valuedge-technical-analysis":{"type":"http","url":"https://valuedge.app/mcp/technical-analysis"},"valuedge-market-data":{"type":"http","url":"https://valuedge.app/mcp/market-data"},"valuedge-trading":{"type":"http","url":"https://valuedge.app/mcp/trading"}});
 const icon=fs.readFileSync(path.join(root,m.icon));const previous=fs.readFileSync('plugins/valuedge-day-trading/.claude-plugin/icon.jpg');assert.ok(icon.length>1000);assert.equal(icon[0],255);assert.equal(icon[1],216);assert.equal(crypto.createHash('sha256').update(icon).digest('hex'),crypto.createHash('sha256').update(previous).digest('hex'));
