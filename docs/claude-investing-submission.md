@@ -8,7 +8,7 @@
 | Repository | `https://github.com/kkfir13/valuedge-mcp` |
 | Branch | `main` |
 | Plugin folder | `plugins/valuedge-investing` |
-| Plugin version | `1.0.3` |
+| Plugin version | `1.0.4` |
 | Display name | Investing & Stock Research by ValuEdge |
 | Short description, if requested | Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist. |
 | Category, if requested | Financial services |
@@ -34,6 +34,6 @@ Read-only checks and Watchlist editing are distinct. Use synthetic holdings in t
 
 ## Measure after publication
 
-Use the directory's discovery and installation data for `investing`, `investing tools`, `stock investing`, `value investing` and `stock research`. Compare visibility in equivalent Claude sessions and record whether existing ValuEdge cards are already installed.
+Use the [keyword inventory](claude-investing/KEYWORDS.md) for the active manifest terms, the discovery baseline, and the measurement sequence. The Listing step should display the ValuEdge mark, the title beginning with **Investing**, and the exact manifest terms.
 
 Website links that use `utm_campaign=investing_plugin` measure traffic from those links. Compare those visits with attributed signup, first useful research, watchlist use and first subscription payment when a verified join is available. Native OAuth traffic through the shared ValuEdge connector can be unattributed to this specific bundle. Keep that traffic separate from confirmed plugin referrals in reporting.
