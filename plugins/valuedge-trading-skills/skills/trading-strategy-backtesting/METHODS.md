@@ -1,0 +1,4 @@
+# Preview and audit checklist
+Use live schema; documented source allows 1/3/5/10/15-year lookbacks for supported config, not necessarily every security or entitlement. Actual preview controls dates and availability. Example: AAPL, 1-year daily long-only RSI crosses above 30 entry, above 60 exit, 5 bps commission and 5 bps slippage per side. This is a hypothetical prompt, not a tested result. If preview changes a rule, stop and clarify.
+Signal at completed close -> next session open; optional conservative daily OHLC exits can model stop-first when both levels touched, not actual intraday sequencing. State price adjustment only if reported. Fixed USD sizing and percentage allocation are distinct.
+Fingerprint binds reviewed config; keep exact request_id for retry. Never claim a preview is a completed run. Use actual returned metrics and same-security benchmark; no unsupported interpolation.

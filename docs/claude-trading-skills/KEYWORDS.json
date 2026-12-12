@@ -1,0 +1,536 @@
+{
+  "primary": "trading",
+  "manifest_count": 34,
+  "inventory_count": 97,
+  "terms": [
+    {
+      "keyword": "trading",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading skills",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading tools",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "stock trading",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading research",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading analysis",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading workflow",
+      "cluster": "Core",
+      "skill": "trading-workflow-navigator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading strategy",
+      "cluster": "Strategy",
+      "skill": "trading-strategy-builder",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading strategies",
+      "cluster": "Strategy",
+      "skill": "trading-strategy-builder",
+      "status": "manifest"
+    },
+    {
+      "keyword": "swing trading",
+      "cluster": "Research",
+      "skill": "trading-swing-research",
+      "status": "manifest"
+    },
+    {
+      "keyword": "momentum trading",
+      "cluster": "Research",
+      "skill": "trading-momentum-breakouts",
+      "status": "manifest"
+    },
+    {
+      "keyword": "technical analysis",
+      "cluster": "Research",
+      "skill": "trading-technical-analysis",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading setups",
+      "cluster": "Research",
+      "skill": "trading-setup-validator",
+      "status": "manifest"
+    },
+    {
+      "keyword": "stock scanner",
+      "cluster": "Research",
+      "skill": "trading-stock-scanner",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading scanner",
+      "cluster": "Research",
+      "skill": "trading-stock-scanner",
+      "status": "manifest"
+    },
+    {
+      "keyword": "breakout analysis",
+      "cluster": "Research",
+      "skill": "trading-momentum-breakouts",
+      "status": "manifest"
+    },
+    {
+      "keyword": "backtesting",
+      "cluster": "Strategy",
+      "skill": "trading-strategy-backtesting",
+      "status": "manifest"
+    },
+    {
+      "keyword": "strategy backtesting",
+      "cluster": "Strategy",
+      "skill": "trading-strategy-backtesting",
+      "status": "manifest"
+    },
+    {
+      "keyword": "stock backtesting",
+      "cluster": "Strategy",
+      "skill": "trading-strategy-backtesting",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading edge",
+      "cluster": "Strategy",
+      "skill": "trading-edge-discovery",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading journal",
+      "cluster": "Review",
+      "skill": "trading-journal-analysis",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading performance",
+      "cluster": "Review",
+      "skill": "trading-performance-coach",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading risk management",
+      "cluster": "Risk",
+      "skill": "trading-risk-management",
+      "status": "manifest"
+    },
+    {
+      "keyword": "risk management",
+      "cluster": "Risk",
+      "skill": "trading-risk-management",
+      "status": "manifest"
+    },
+    {
+      "keyword": "position sizing",
+      "cluster": "Risk",
+      "skill": "trading-position-sizing",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading psychology",
+      "cluster": "Review",
+      "skill": "trading-psychology-discipline",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading coach",
+      "cluster": "Review",
+      "skill": "trading-performance-coach",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading plan",
+      "cluster": "Plan",
+      "skill": "trading-plan-exit-rules",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading playbook",
+      "cluster": "Plan",
+      "skill": "trading-playbook",
+      "status": "manifest"
+    },
+    {
+      "keyword": "profit factor",
+      "cluster": "Review",
+      "skill": "trading-performance-coach",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading expectancy",
+      "cluster": "Review",
+      "skill": "trading-performance-coach",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trade review",
+      "cluster": "Review",
+      "skill": "trading-journal-analysis",
+      "status": "manifest"
+    },
+    {
+      "keyword": "drawdown analysis",
+      "cluster": "Risk",
+      "skill": "trading-risk-management",
+      "status": "manifest"
+    },
+    {
+      "keyword": "market regime",
+      "cluster": "Research",
+      "skill": "trading-market-regime-analysis",
+      "status": "manifest"
+    },
+    {
+      "keyword": "trading assistant",
+      "skill": "trading-workflow-navigator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "AI trading research",
+      "skill": "trading-workflow-navigator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "stock trading tools",
+      "skill": "trading-workflow-navigator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading checklist",
+      "skill": "trading-workflow-navigator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "market breadth",
+      "skill": "trading-market-regime-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "sector strength",
+      "skill": "trading-market-regime-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "market trend",
+      "skill": "trading-market-regime-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "market context",
+      "skill": "trading-market-regime-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "technical stock screener",
+      "skill": "trading-stock-scanner",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "RSI screener",
+      "skill": "trading-stock-scanner",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "momentum stock screener",
+      "skill": "trading-stock-scanner",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "hybrid stock screener",
+      "skill": "trading-stock-scanner",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "swing trading setups",
+      "skill": "trading-swing-research",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "swing trading research",
+      "skill": "trading-swing-research",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "multi-day trading",
+      "skill": "trading-swing-research",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "breakout research",
+      "skill": "trading-momentum-breakouts",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "relative volume",
+      "skill": "trading-momentum-breakouts",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "momentum analysis",
+      "skill": "trading-momentum-breakouts",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "pullback trading",
+      "skill": "trading-momentum-breakouts",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "RSI",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "MACD",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "ATR",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "moving averages",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "support and resistance",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "Bollinger Bands",
+      "skill": "trading-technical-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trade setup checklist",
+      "skill": "trading-setup-validator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "setup validation",
+      "skill": "trading-setup-validator",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "position size calculator",
+      "skill": "trading-position-sizing",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "risk per share",
+      "skill": "trading-position-sizing",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "risk reward ratio",
+      "skill": "trading-position-sizing",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "R multiple",
+      "skill": "trading-position-sizing",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading exposure",
+      "skill": "trading-risk-management",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "drawdown recovery",
+      "skill": "trading-risk-management",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "risk budgeting",
+      "skill": "trading-risk-management",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trade planning",
+      "skill": "trading-plan-exit-rules",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "exit strategy",
+      "skill": "trading-plan-exit-rules",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "stop loss research",
+      "skill": "trading-plan-exit-rules",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "strategy design",
+      "skill": "trading-strategy-builder",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "mean reversion",
+      "skill": "trading-strategy-builder",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trend following",
+      "skill": "trading-strategy-builder",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "daily bar backtesting",
+      "skill": "trading-strategy-backtesting",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "historical strategy testing",
+      "skill": "trading-strategy-backtesting",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "ETF backtesting",
+      "skill": "trading-strategy-backtesting",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "strategy discovery",
+      "skill": "trading-edge-discovery",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "buy and hold comparison",
+      "skill": "trading-edge-discovery",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "out of sample validation",
+      "skill": "trading-edge-discovery",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "backtest overfitting",
+      "skill": "trading-backtest-audit",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "backtest audit",
+      "skill": "trading-backtest-audit",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "look ahead bias",
+      "skill": "trading-backtest-audit",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "compare backtests",
+      "skill": "trading-strategy-comparison",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "strategy performance comparison",
+      "skill": "trading-strategy-comparison",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "closed trades",
+      "skill": "trading-journal-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "realized P&L",
+      "skill": "trading-journal-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trade history",
+      "skill": "trading-journal-analysis",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trade performance analytics",
+      "skill": "trading-performance-coach",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "expectancy calculator",
+      "skill": "trading-performance-coach",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "R multiples",
+      "skill": "trading-performance-coach",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading discipline",
+      "skill": "trading-psychology-discipline",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading reflection",
+      "skill": "trading-psychology-discipline",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading rules",
+      "skill": "trading-playbook",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "trading playbook template",
+      "skill": "trading-playbook",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "weekly trading review",
+      "skill": "trading-period-review",
+      "status": "editorial-only"
+    },
+    {
+      "keyword": "monthly trading review",
+      "skill": "trading-period-review",
+      "status": "editorial-only"
+    }
+  ],
+  "excluded": [
+    "live trading signals",
+    "automated trading",
+    "order execution",
+    "crypto trading",
+    "intraday backtesting",
+    "guaranteed returns",
+    "best stocks to buy",
+    "options scalping"
+  ]
+}

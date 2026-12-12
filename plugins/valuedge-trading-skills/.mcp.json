@@ -1,0 +1,18 @@
+{
+  "valuedge-screener": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/screener"
+  },
+  "valuedge-technical-analysis": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/technical-analysis"
+  },
+  "valuedge-market-data": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/market-data"
+  },
+  "valuedge-trading": {
+    "type": "http",
+    "url": "https://valuedge.app/mcp/trading"
+  }
+}

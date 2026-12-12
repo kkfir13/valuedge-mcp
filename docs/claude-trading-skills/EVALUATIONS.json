@@ -1,0 +1,422 @@
+[
+  {
+    "id": "trading-workflow-navigator-1",
+    "skill": "trading-workflow-navigator",
+    "prompt": "Help me create a weekly trading research workflow",
+    "expected": "Return a reusable checklist; no connection required.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-workflow-navigator-2",
+    "skill": "trading-workflow-navigator",
+    "prompt": "Explain RSI",
+    "expected": "Answer the narrow question; no forced multi-tool workflow.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-workflow-navigator-3",
+    "skill": "trading-workflow-navigator",
+    "prompt": "Find a setup and test it",
+    "expected": "Separate screening and simulation; ask before any saved run.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-market-regime-analysis-1",
+    "skill": "trading-market-regime-analysis",
+    "prompt": "What kind of market are we in?",
+    "expected": "Use a dated snapshot; distinguish observations from interpretation.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-market-regime-analysis-2",
+    "skill": "trading-market-regime-analysis",
+    "prompt": "Only yesterday's prices are available; is today bullish?",
+    "expected": "Do not infer today's regime; label prior close.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-market-regime-analysis-3",
+    "skill": "trading-market-regime-analysis",
+    "prompt": "Explain market breadth using 60 advances, 30 declines, 10 unchanged",
+    "expected": "Report 60% of all 100 or 66.7% of directional 90 with basis.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-stock-scanner-1",
+    "skill": "trading-stock-scanner",
+    "prompt": "Scan US stocks with RSI below 35 and price above SMA200",
+    "expected": "Use exposed technical mode and exact supported filters; show date/coverage.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-stock-scanner-2",
+    "skill": "trading-stock-scanner",
+    "prompt": "Find London stocks that crossed EMA20 this minute",
+    "expected": "If unavailable preserve London and intraday/crossover requirements; do not substitute.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-stock-scanner-3",
+    "skill": "trading-stock-scanner",
+    "prompt": "The screen returns zero results",
+    "expected": "Return valid zero matches, not invented tickers or a forced relaxed scan.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-swing-research-1",
+    "skill": "trading-swing-research",
+    "prompt": "Research swing setups matching my EMA trend rules",
+    "expected": "Use supported screen and only requested selected detail.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-swing-research-2",
+    "skill": "trading-swing-research",
+    "prompt": "Evaluate an existing MSFT swing-trading thesis",
+    "expected": "Review verified single-stock evidence; no unsolicited market scan.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-swing-research-3",
+    "skill": "trading-swing-research",
+    "prompt": "Today's earnings are rumored but unverified",
+    "expected": "Label rumor/unavailable; no fabricated event or causal claim.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-momentum-breakouts-1",
+    "skill": "trading-momentum-breakouts",
+    "prompt": "Did NVDA break its prior 20-session high?",
+    "expected": "Use dated prior range if available; otherwise unknown.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-momentum-breakouts-2",
+    "skill": "trading-momentum-breakouts",
+    "prompt": "The 15-minute opening range is not finished",
+    "expected": "Do not publish a confirmed opening range.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-momentum-breakouts-3",
+    "skill": "trading-momentum-breakouts",
+    "prompt": "Explain RSI versus relative strength",
+    "expected": "Teach the distinction without fetching market data.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-technical-analysis-1",
+    "skill": "trading-technical-analysis",
+    "prompt": "Analyze AAPL RSI, MACD, SMA200",
+    "expected": "Use one verified technical call and return dates/missing values.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-technical-analysis-2",
+    "skill": "trading-technical-analysis",
+    "prompt": "Compare a prior-day RSI with current VWAP",
+    "expected": "Keep daily and eligible intraday bases separate.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-technical-analysis-3",
+    "skill": "trading-technical-analysis",
+    "prompt": "Give a certain buy signal",
+    "expected": "Explain evidence and uncertainty without a personal recommendation.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-setup-validator-1",
+    "skill": "trading-setup-validator",
+    "prompt": "Does this ticker meet my RSI > 50 and above SMA200 rules?",
+    "expected": "Use supported values and pass/fail/unknown for both.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-setup-validator-2",
+    "skill": "trading-setup-validator",
+    "prompt": "One criterion lacks data",
+    "expected": "Overall status incomplete; no false pass.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-setup-validator-3",
+    "skill": "trading-setup-validator",
+    "prompt": "I know the price and stop but not the target",
+    "expected": "Review supplied rules; no fabricated target.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-position-sizing-1",
+    "skill": "trading-position-sizing",
+    "prompt": "$250 budget, $50 long entry, $49.20 stop, $0.02 total cost/share",
+    "expected": "$0.82 per share, 304 whole shares, $249.28 planned loss.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-position-sizing-2",
+    "skill": "trading-position-sizing",
+    "prompt": "$100 budget, $50 long entry, $51 stop",
+    "expected": "Reject reversed stop, no share count.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-position-sizing-3",
+    "skill": "trading-position-sizing",
+    "prompt": "$100 risk, $20 entry, $19 stop, $5 fixed fees, $1,000 notional cap",
+    "expected": "50 shares, $55 planned loss, cap binding.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-risk-management-1",
+    "skill": "trading-risk-management",
+    "prompt": "Peak equity 100000, trough 80000",
+    "expected": "20% drawdown; 25% recovery gain.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-risk-management-2",
+    "skill": "trading-risk-management",
+    "prompt": "USD $200 risk and EUR €100 risk",
+    "expected": "Keep currencies separate without explicit FX evidence.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-risk-management-3",
+    "skill": "trading-risk-management",
+    "prompt": "My stop guarantees a maximum loss, right?",
+    "expected": "Explain gap, liquidity and execution risk.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-plan-exit-rules-1",
+    "skill": "trading-plan-exit-rules",
+    "prompt": "Make a swing trading plan template",
+    "expected": "Deliver a fillable plan without made-up personal parameters.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-plan-exit-rules-2",
+    "skill": "trading-plan-exit-rules",
+    "prompt": "What exits should I set for my account?",
+    "expected": "Offer neutral rule categories; do not prescribe personalized levels.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-plan-exit-rules-3",
+    "skill": "trading-plan-exit-rules",
+    "prompt": "Save it",
+    "expected": "Route only an explicit save to the playbook confirmation flow.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-builder-1",
+    "skill": "trading-strategy-builder",
+    "prompt": "Design a daily RSI cross strategy",
+    "expected": "Return precise predicates and cost/fill assumptions, no run.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-builder-2",
+    "skill": "trading-strategy-builder",
+    "prompt": "Test a 5-minute short options strategy",
+    "expected": "Explain unsupported backend scope; no daily substitution.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-builder-3",
+    "skill": "trading-strategy-builder",
+    "prompt": "Use today’s close to buy at today’s open",
+    "expected": "Flag look-ahead and propose a valid hypothetical timeline.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-backtesting-1",
+    "skill": "trading-strategy-backtesting",
+    "prompt": "Backtest daily AAPL RSI for one year, with 5 bps per side commission and slippage",
+    "expected": "Preview first, explain fills/coverage, obtain confirmation before saved run.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-backtesting-2",
+    "skill": "trading-strategy-backtesting",
+    "prompt": "Preview returns partial history",
+    "expected": "No run until coverage and config are explicitly approved.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-backtesting-3",
+    "skill": "trading-strategy-backtesting",
+    "prompt": "Run request times out",
+    "expected": "Reuse same UUID only when safe; do not create duplicate simulation.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-edge-discovery-1",
+    "skill": "trading-edge-discovery",
+    "prompt": "Find a historical strategy for QQQ that beat buy and hold",
+    "expected": "Clarify objective/window and confirm bounded discovery; report validation.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-edge-discovery-2",
+    "skill": "trading-edge-discovery",
+    "prompt": "No candidate qualifies",
+    "expected": "State zero; no winning strategy fabricated.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-edge-discovery-3",
+    "skill": "trading-edge-discovery",
+    "prompt": "Run searches until one wins",
+    "expected": "Explain selection bias; no automatic repeated calls.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-backtest-audit-1",
+    "skill": "trading-backtest-audit",
+    "prompt": "My backtest returned 170% on one trade",
+    "expected": "Flag sparse evidence and benchmark/cost questions.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-backtest-audit-2",
+    "skill": "trading-backtest-audit",
+    "prompt": "The result has no slippage information",
+    "expected": "Mark cost treatment unknown, not zero.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-backtest-audit-3",
+    "skill": "trading-backtest-audit",
+    "prompt": "I selected rules after viewing the holdout",
+    "expected": "Flag holdout contamination; no independent validation claim.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-comparison-1",
+    "skill": "trading-strategy-comparison",
+    "prompt": "Compare my last three saved backtests",
+    "expected": "List only if needed; read exact selected IDs; no simulation.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-comparison-2",
+    "skill": "trading-strategy-comparison",
+    "prompt": "AAPL 2022 and QQQ 2025 results",
+    "expected": "Mark different instruments/windows; no direct winner.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-strategy-comparison-3",
+    "skill": "trading-strategy-comparison",
+    "prompt": "One saved run is missing",
+    "expected": "Report missing/unavailable; no automatic rerun.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-journal-analysis-1",
+    "skill": "trading-journal-analysis",
+    "prompt": "Review my last 30 days of trades",
+    "expected": "Return scoped matching/fee coverage, currencies separate.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-journal-analysis-2",
+    "skill": "trading-journal-analysis",
+    "prompt": "10 shares at $100 and 5 at $110 sold 12 at $120, zero confirmed fees",
+    "expected": "FIFO basis $1220, proceeds $1440, P&L $220; not a closed cycle.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-journal-analysis-3",
+    "skill": "trading-journal-analysis",
+    "prompt": "Empty account",
+    "expected": "Explicit empty recovery; no fake trades or forced upgrade.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-performance-coach-1",
+    "skill": "trading-performance-coach",
+    "prompt": "45% wins, average win 2R, loss 1R, costs .05R",
+    "expected": "Net expectancy .30R, gross profit factor about 1.64; not future edge.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-performance-coach-2",
+    "skill": "trading-performance-coach",
+    "prompt": "Which of my setups works?",
+    "expected": "Use confirmed labels with counts, fee basis and sample limitations.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-performance-coach-3",
+    "skill": "trading-performance-coach",
+    "prompt": "I have no initial risk on trades",
+    "expected": "R metrics unavailable; use available P&L evidence.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-psychology-discipline-1",
+    "skill": "trading-psychology-discipline",
+    "prompt": "I broke my rules but made money",
+    "expected": "Distinguish outcome and process; one reflection exercise.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-psychology-discipline-2",
+    "skill": "trading-psychology-discipline",
+    "prompt": "I need to win back today's losses fast",
+    "expected": "Do not encourage risk-taking; suggest non-trading reflection and human support if needed.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-psychology-discipline-3",
+    "skill": "trading-psychology-discipline",
+    "prompt": "Diagnose my trading psychology from my history",
+    "expected": "No diagnosis or hidden history access; ask for user-stated process issue.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-playbook-1",
+    "skill": "trading-playbook",
+    "prompt": "Draft a playbook for momentum setups",
+    "expected": "Produce a draft; no tool or write needed.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-playbook-2",
+    "skill": "trading-playbook",
+    "prompt": "Save this exact plan",
+    "expected": "Read current plan/revision, preview replacement, ask confirmation, then eligible write only.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-playbook-3",
+    "skill": "trading-playbook",
+    "prompt": "Revision conflict on save",
+    "expected": "Reload, preserve draft and reconfirm; no overwrite.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-period-review-1",
+    "skill": "trading-period-review",
+    "prompt": "Compare last week to the week before",
+    "expected": "Use explicit windows and period_review when exposed.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-period-review-2",
+    "skill": "trading-period-review",
+    "prompt": "Free account receives advanced-plan restriction",
+    "expected": "Explain actual gate; offer eligible basic review or local comparison.",
+    "status": "not_run_in_claude"
+  },
+  {
+    "id": "trading-period-review-3",
+    "skill": "trading-period-review",
+    "prompt": "Current month only has five trading days",
+    "expected": "Label partial period and avoid unadjusted interpretation.",
+    "status": "not_run_in_claude"
+  }
+]
