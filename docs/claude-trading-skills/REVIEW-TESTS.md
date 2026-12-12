@@ -74,3 +74,5 @@
 
 ## Local repository check
 Run `node docs/claude-trading-skills/validate.mjs` from the repository root. This checks packaging, references, manifest/marketplace alignment, keyword inventory, evaluations, connector allowlist, and synthetic arithmetic fixtures. It does not call MCP, Anthropic models or the portal.
+
+The separate read-only check `node docs/claude-trading-skills/catalog-check.mjs` requests public `tools/list` from all four existing endpoints, validates mapped names and object input schemas and reports advertised screen modes. No tool execution or account access; network/catalog availability is required. It is not a Claude host or account-entitlement test.
