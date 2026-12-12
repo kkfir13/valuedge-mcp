@@ -1,15 +1,12 @@
 {
   "name": "valuedge-investing",
   "displayName": "Investing & Stock Research by ValuEdge",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
   "author": {
-    "name": "ValuEdge",
-    "email": "hello@valuedge.app",
-    "url": "https://valuedge.app"
+    "name": "ValuEdge"
   },
   "homepage": "https://valuedge.app/connect",
-  "repository": "https://github.com/kkfir13/valuedge-mcp",
   "license": "MIT",
   "keywords": [
     "investing",

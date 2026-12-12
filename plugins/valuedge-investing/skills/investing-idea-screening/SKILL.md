@@ -9,7 +9,7 @@ Turn a vague goal ("cheap quality stocks", "dividend payers in Europe") into a r
 
 ## Data source: ValuEdge
 
-This skill uses the ValuEdge screener from the connector bundled with this plugin (`https://valuedge.app/mcp`).
+Use the stock screener provided by the ValuEdge connector.
 
 - Use `screen_stocks` with supported criteria. State the proposed filters and, when the request is clear, run the screen without an extra question.
 - If the tool requires OAuth, offer the native ValuEdge connection once. If the user cannot or chooses not to connect, show the proposed criteria and say that the scan has not run.
@@ -37,7 +37,7 @@ ValuEdge's screener has modes with different coverage:
 - Independent US fundamental screening
 - Supported international markets (use the exact market code, for example `LSE` for London). Never substitute US stocks for an international request.
 
-Match the live tool schema. For a first US valuation screen, use a supported preset when it satisfies the request. State which filters were applied and flag any unsupported criteria. If the requested screen has a plan or quota limit, keep any returned preview, explain the exact limit once and offer a supported alternative if available. Share the tool's plan-information link when asked how to get access.
+Match the live tool schema. For a first US valuation screen, use a supported preset when it satisfies the request. State which filters were applied and flag any unsupported criteria. If the requested screen has a plan or quota limit, keep any returned preview, explain the exact limit once and offer a supported alternative if available. If asked about access, explain the plan or permission the tool reports.
 
 ### 3. Report honestly
 

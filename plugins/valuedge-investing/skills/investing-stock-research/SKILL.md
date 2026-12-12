@@ -9,7 +9,7 @@ Help the user decide whether a stock deserves a place in a long-term portfolio. 
 
 ## Data source: ValuEdge
 
-The bundled ValuEdge connector (`https://valuedge.app/mcp`) provides lookup, valuation, fundamentals and watchlist tools. Use it for ValuEdge figures. Show the available dates and coverage and explain any material missing evidence.
+Use the ValuEdge connector for security lookup, valuation, fundamentals and watchlist research. Show the available dates and coverage and explain any material missing evidence.
 
 - Start with an available guest lookup or basic valuation when it answers the question. If the requested protected action requires sign-in, offer the native ValuEdge connection once.
 - Use another connected source if requested. Attribute any sourced or user-supplied figures to their origin.
@@ -77,13 +77,13 @@ Use this structure:
 **Before buying, check:** position size versus your portfolio, your time horizon, and the next earnings date (from news if connected, or the company's investor relations page)
 ```
 
-If the user wants to continue, offer one relevant step, such as comparing a named peer or explaining a valuation assumption. For a plan or quota limit, state the tool's actual limit and preserve any result already returned. Share the tool's plan-information link when the user asks how to get access.
+If the user wants to continue, offer one relevant step, such as comparing a named peer or explaining a valuation assumption. For a plan or quota limit, state the tool's actual limit and preserve any result already returned. If asked about access, explain the plan or permission the tool reports.
 
 ## Save or revisit an idea
 
 - For a save-only request, skip the valuation. Use the already verified listing from the conversation, or use `search_securities` to identify it. If more than one listing fits, ask the user to choose.
 - Present the exact listing and target watchlist for confirmation. Use `list_my_watchlists` if the user has several lists and the target is unclear. After the user confirms, call `add_to_my_watchlist` only if supported and separately authorized in ValuEdge. Use the verified ticker and exchange, with the returned `watchlist_id` for a confirmed named list.
-- Report a save only if the tool returns `added` or `already_tracked`. On a sign-in, permission or plan boundary, explain what the tool returned and keep the existing research visible. If the user asks to finish on the website, offer the manual [ValuEdge Watchlist](https://valuedge.app/watchlist?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=watchlist).
+- Report a save only if the tool returns `added` or `already_tracked`. On a sign-in, permission or plan boundary, explain what the tool returned and keep the existing research visible. If the user asks to finish in ValuEdge, give them the verified ticker and exchange to add in Watchlist.
 - If the user asks to revisit saved ideas, use `get_my_watchlist`. Check updated data for only the tickers they choose.
 
 ## Guardrails
