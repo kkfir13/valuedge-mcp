@@ -11,7 +11,7 @@
     {
       "name": "valuedge-investing",
       "source": "./plugins/valuedge-investing",
-      "description": "Investing research for long-term investors: stock research, fair value, idea screening and portfolio checkups with ValuEdge.",
+      "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
       "category": "finance"
     },
     {

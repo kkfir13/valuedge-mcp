@@ -1,16 +1,17 @@
 # Investing & Stock Research by ValuEdge
 
-**Investing research for long-term investors in Claude.** Research a stock before you buy it, find investment ideas with a real stock screener, check fair value and margin of safety, and review your portfolio for diversification and concentration. Every figure comes from ValuEdge with its data date, so you can check it.
+**Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.** Use ValuEdge in Claude to screen stocks for a long-term investing idea, check a company's margin of safety and fundamentals, or see how much of your portfolio is tied up in a few positions. Results include available data dates and coverage.
 
-This plugin packages four investing skills with the ValuEdge connector (`https://valuedge.app/mcp`). It is research and education. It does not place trades, move money or give personalized financial advice.
+This plugin packages four investing skills with the ValuEdge connector (`https://valuedge.app/mcp`). ValuEdge provides research and education. Saving a research idea updates your ValuEdge watchlist after you confirm and grant editing permission.
 
 ## What you can ask
 
 | Goal | Example prompt | Skill |
 | --- | --- | --- |
-| Research a stock before investing | "Is Microsoft a good long-term investment at today's price? Give me the bull and bear case." | `investing-stock-research` |
+| Research a stock before investing | "What is Microsoft’s fair value versus its latest available price? Show the estimate date and one key assumption." | `investing-stock-research` |
 | Fair value and margin of safety | "What is Costco's fair value and margin of safety on ValuEdge?" | `investing-stock-research` |
-| Find investment ideas | "Find undervalued quality stocks with low debt." | `investing-idea-screening` |
+| Find investment ideas | "Screen US stocks for positive margin of safety and profitability. Show the filters, coverage and up to five matches." | `investing-idea-screening` |
+| Save and revisit a research idea | "Compare two names from this shortlist. Ask me which one to save to my ValuEdge watchlist." | `investing-stock-research` |
 | International ideas | "Screen London-listed dividend stocks." | `investing-idea-screening` |
 | Portfolio review | "Review my portfolio. Am I too concentrated?" | `investing-portfolio-checkup` |
 | Dividend income | "How much dividend income does my portfolio produce?" | `investing-portfolio-checkup` |
@@ -18,11 +19,11 @@ This plugin packages four investing skills with the ValuEdge connector (`https:/
 
 ## How it works
 
-1. Install the plugin. Claude asks you to connect ValuEdge the first time a skill needs data.
-2. Sign in with a ValuEdge account (a free account is available at [valuedge.app/connect](https://valuedge.app/connect)). Some research uses your plan's allowance, and the tools tell you when a limit applies.
-3. Ask in plain language. Claude picks the right skill, calls ValuEdge, and shows each number with its date.
+1. Try a ticker lookup or a basic fair-value question. Where Claude offers guest access, you can get the dated estimate before signing in.
+2. Connect a ValuEdge account when you want to run a screen or open your saved research. You can create a free account. Access depends on the tool, your plan and your remaining allowance. [ValuEdge setup guide](https://valuedge.app/connect?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=setup)
+3. Pick a name to research further or save it to your watchlist. Return later to check the investment idea against updated data.
 
-Without a ValuEdge connection the skills still explain methods and frameworks, and they label any figure that did not come from a tool as unverified.
+The skills can also explain general methods or work with holdings and cited data you supply. ValuEdge fair values are model estimates. The plugin cannot place trades or move funds.
 
 ### Install in Claude Code
 

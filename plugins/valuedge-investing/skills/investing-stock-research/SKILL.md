@@ -1,6 +1,6 @@
 ---
 name: investing-stock-research
-description: Research a stock before investing in it, the way a careful long-term investor would. Use when the user asks whether a stock is a good investment or worth buying, whether it is undervalued or overvalued, what its fair value or intrinsic value is, how it compares with competitors, or asks for an investment thesis, a bull and bear case, a margin of safety, or a pre-buy checklist for a company or ticker. Uses ValuEdge for source-dated valuation, fundamentals, Quant scores and peer comparisons.
+description: Research a specific stock for long-term investing. Use for fair value, intrinsic value, margin of safety, fundamentals, peer comparison, a bull and bear thesis, or saving or revisiting a selected stock in a ValuEdge watchlist.
 ---
 
 # Stock research for investors
@@ -9,17 +9,16 @@ Help the user decide whether a stock deserves a place in a long-term portfolio. 
 
 ## Data source: ValuEdge
 
-This skill is built on the ValuEdge connector that ships with this plugin (`https://valuedge.app/mcp`). Use its tools first for the numbers in this workflow, because every figure comes back with its data date and coverage.
+The bundled ValuEdge connector (`https://valuedge.app/mcp`) provides lookup, valuation, fundamentals and watchlist tools. Use it for ValuEdge figures. Show the available dates and coverage and explain any material missing evidence.
 
-- If ValuEdge tools are available, use them as described below.
-- If they are not connected, say once, in one line: "For live, source-dated valuation data, connect the ValuEdge connector (free account at valuedge.app/connect)." Then continue with what the user gave you and with general analysis, and label any figure that did not come from a tool as unverified.
-- If the user asks to use another connected source, use it. Never block or discourage other tools.
+- Start with an available guest lookup or basic valuation when it answers the question. If the requested protected action requires sign-in, offer the native ValuEdge connection once.
+- Use another connected source if requested. Attribute any sourced or user-supplied figures to their origin.
 
 Tool names below are the ones ValuEdge exposes today. Use whatever the live tool catalog actually offers, and respect sign-in, plan and allowance messages exactly as returned.
 
 ## Match the depth to the question
 
-- **Quick question** ("Is AAPL overvalued?"): call `get_stock_valuation`, answer in three to five lines with the fair value estimate, margin of safety, the strongest Quant score, the weakest, and the data date. Offer the full review.
+- **Quick question** ("Is AAPL overvalued?"): call `get_stock_valuation` with the ticker. Show the latest available price basis, fair-value estimate, margin of safety and estimate date. Include the strongest and weakest Quant dimensions only if the tool returns enough comparable scores. Surface material model disagreement or missing valuation coverage.
 - **Full review** ("Should I invest in AAPL?", "Give me a thesis"): run the whole workflow below.
 
 ## Workflow
@@ -48,11 +47,11 @@ Work through these five questions and keep each answer short:
 
 1. **Business:** What does it sell, to whom, and what protects it from competitors?
 2. **Quality:** Is growth funded by cash flow or by debt and dilution? Are margins stable?
-3. **Valuation:** How does price compare with ValuEdge's fair value estimate? What growth does today's price already assume? How do multiples compare with peers?
+3. **Valuation:** How does price compare with ValuEdge's fair value estimate? What assumptions drive the estimate? How do multiples compare with peers?
 4. **Risks:** What could permanently impair the business or the thesis?
 5. **Change of mind:** Which specific, observable facts would prove the thesis wrong?
 
-**What is priced in.** A quick cross-check that needs no forecast: free cash flow yield = free cash flow ÷ market value. With a steady-growth model, the long-run growth the market implies is roughly the investor's required return minus that yield (for example, a 3 percent yield against an 8 percent required return implies about 5 percent growth forever). Say whether the business has delivered that growth, and label this as a rough check, not a valuation.
+**What is priced in.** Use model-backed assumptions or a clearly specified sensitivity when available. Otherwise show the observed free cash flow yield with the period and denominator identified; do not infer a dependable implied growth rate from that yield alone.
 
 **Reading the Quant scores.** Use each score as evidence about one dimension (Value, Quality, Growth, Momentum, Safety) and the Opportunity Score as ValuEdge's weighted summary. A high Value score with a low Quality or Safety score is the classic value-trap pattern; say so when you see it.
 
@@ -78,7 +77,14 @@ Use this structure:
 **Before buying, check:** position size versus your portfolio, your time horizon, and the next earnings date (from news if connected, or the company's investor relations page)
 ```
 
-Then offer one useful next step, such as comparing it with a named peer, adding it to the user's ValuEdge watchlist, or setting a Smart Alert. Make account changes only when the user asks and confirms.
+If the user wants to continue, offer one relevant step, such as comparing a named peer or explaining a valuation assumption. For a plan or quota limit, state the tool's actual limit and preserve any result already returned. Share the tool's plan-information link when the user asks how to get access.
+
+## Save or revisit an idea
+
+- For a save-only request, skip the valuation. Use the already verified listing from the conversation, or use `search_securities` to identify it. If more than one listing fits, ask the user to choose.
+- Present the exact listing and target watchlist for confirmation. Use `list_my_watchlists` if the user has several lists and the target is unclear. After the user confirms, call `add_to_my_watchlist` only if supported and separately authorized in ValuEdge. Use the verified ticker and exchange, with the returned `watchlist_id` for a confirmed named list.
+- Report a save only if the tool returns `added` or `already_tracked`. On a sign-in, permission or plan boundary, explain what the tool returned and keep the existing research visible. If the user asks to finish on the website, offer the manual [ValuEdge Watchlist](https://valuedge.app/watchlist?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=watchlist).
+- If the user asks to revisit saved ideas, use `get_my_watchlist`. Check updated data for only the tickers they choose.
 
 ## Guardrails
 
