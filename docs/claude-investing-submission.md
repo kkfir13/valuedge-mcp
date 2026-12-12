@@ -6,9 +6,9 @@
 | --- | --- |
 | Submission type | Plugin bundle |
 | Repository | `https://github.com/kkfir13/valuedge-mcp` |
-| Branch | `main` |
+| Branch | `release/claude-investing` |
 | Plugin folder | `plugins/valuedge-investing` |
-| Plugin version | `1.0.7` |
+| Plugin version | `1.0.8` |
 | Display name | Investing & Stock Research by ValuEdge |
 | Short description, if requested | Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist. |
 | Category, if requested | Financial services |
