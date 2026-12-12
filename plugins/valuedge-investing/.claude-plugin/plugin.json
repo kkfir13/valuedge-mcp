@@ -1,7 +1,7 @@
 {
   "name": "valuedge-investing",
   "displayName": "Investing & Stock Research by ValuEdge",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
   "author": {
     "name": "ValuEdge"
@@ -13,12 +13,15 @@
     "investing tools",
     "stock investing",
     "value investing",
+    "long-term investing",
     "investment research",
     "stock research",
     "stock analysis",
+    "fundamental analysis",
     "stock screener",
     "stock valuation",
     "fair value",
+    "intrinsic value",
     "margin of safety",
     "undervalued stocks",
     "stock watchlist",
