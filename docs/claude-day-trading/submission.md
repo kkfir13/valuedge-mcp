@@ -8,7 +8,7 @@
 | Repository | https://github.com/kkfir13/valuedge-mcp |
 | Branch | main |
 | Plugin folder | plugins/valuedge-day-trading |
-| Version | 1.0.1 |
+| Version | 1.0.2 |
 | Display name | Day Trading Journal & Prep by ValuEdge |
 | Short description | Build a U.S. stock watchlist for day trading, calculate position size, and review closed trades in ValuEdge. |
 | Category if requested | Financial services |

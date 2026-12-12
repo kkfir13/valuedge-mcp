@@ -25,6 +25,19 @@ This plugin packages four investing skills with the ValuEdge connector. ValuEdge
 
 The skills can also explain general methods or work with holdings and cited data you supply. ValuEdge fair values are model estimates. The plugin cannot place trades or move funds.
 
+## Connected tool permissions
+
+The Investing skills read research and account information and can add a verified stock or ETF to a ValuEdge watchlist with separate write permission and confirmation. The ValuEdge connector also exposes the actions below. Actions other than adding a watchlist item are outside the packaged Investing workflows.
+
+- **Send feedback.** `send_feedback` sends a product issue or suggestion to the ValuEdge team only under the user's separate ValuEdge feedback permission and any approval required by Claude. Reports omit personal and financial data, tickers, credentials, prompts, and conversation transcripts.
+- **Save or edit manual portfolio records.** `record_my_portfolio_transaction` records a trade that already occurred in a manual ValuEdge portfolio. `edit_my_portfolio_transaction` can correct the quantity or entry price of one eligible manually recorded BUY. These actions require portfolio write permission and cannot change broker-synced positions.
+- **Permanently delete manual portfolio records.** `remove_my_portfolio_transaction` can delete a specific user-owned manual BUY or SELL. `remove_my_portfolio_holding` can delete the eligible manual transaction history for one holding in one portfolio. Deletion requires write permission and explicit confirmation. Synced and imported records are excluded.
+- **Manage ValuEdge watchlists.** `add_to_my_watchlist` saves a verified listing. `remove_from_my_watchlist` deletes a saved watchlist item. `create_my_watchlist` and `rename_my_watchlist` create and rename eligible folders without changing holdings. These tools require separate watchlist write permission. Adding or removing an item requires confirmation.
+- **Change stock monitoring.** `manage_my_smart_alert_monitoring` can activate or pause Smart Alerts monitoring for one identified ticker. It requires the user's separate authorization for the AI connection and applies the confirmed monitoring choice.
+- **Prepare or save historical simulations.** `preview_backtest` can prepare a bounded historical data cache. `discover_trading_strategies` can compute and cache a historical study. `run_backtest` runs a reviewed simulation and saves the result to the user's ValuEdge account.
+
+These actions cannot place brokerage orders, move funds, make payments, publish content, or grant access to an account.
+
 ## Skills
 
 - **investing-stock-research:** a five-question research method (business, quality, valuation, risks, what would change your mind) with fair value, margin of safety, the five ValuEdge Quant scores, fundamentals and peer comparison.
