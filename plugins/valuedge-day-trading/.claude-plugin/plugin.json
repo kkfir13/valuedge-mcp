@@ -1,7 +1,7 @@
 {
   "name": "valuedge-day-trading",
   "displayName": "Day Trading Journal & Prep by ValuEdge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build a U.S. stock watchlist for day trading, calculate position size, and review closed trades in ValuEdge.",
   "author": {
     "name": "ValuEdge"
