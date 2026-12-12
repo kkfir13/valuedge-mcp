@@ -2,7 +2,7 @@
 
 **Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.** Use ValuEdge in Claude to screen stocks for a long-term investing idea, check a company's margin of safety and fundamentals, or see how much of your portfolio is tied up in a few positions. Results include available data dates and coverage.
 
-This plugin packages four investing skills with the ValuEdge connector (`https://valuedge.app/mcp`). ValuEdge provides research and education. Saving a research idea updates your ValuEdge watchlist after you confirm and grant editing permission.
+This plugin packages four investing skills with the ValuEdge connector. ValuEdge provides research and education. Saving a research idea updates your ValuEdge watchlist after you confirm and grant editing permission.
 
 ## What you can ask
 
@@ -24,14 +24,6 @@ This plugin packages four investing skills with the ValuEdge connector (`https:/
 3. Pick a name to research further or save it to your watchlist. Return later to check the investment idea against updated data.
 
 The skills can also explain general methods or work with holdings and cited data you supply. ValuEdge fair values are model estimates. The plugin cannot place trades or move funds.
-
-### Install in Claude Code
-
-```
-/plugin install valuedge-investing --marketplace kkfir13/valuedge-mcp
-```
-
-In Claude and Cowork, add it from the plugin directory once it is listed.
 
 ## Skills
 
@@ -55,7 +47,7 @@ No. ValuEdge can update your own watchlist or manual portfolio records only when
 No. Prices and indicators are daily or the latest cached values, always shown with their date.
 
 ### What does the plugin send and store?
-The plugin contains only instructions (skills) and one HTTPS connector address. When you use a skill, Claude sends the tickers and questions needed for that request to ValuEdge over the connector you authorize. Portfolio data is read only from your own signed-in ValuEdge account. The plugin itself stores nothing and runs no scripts. See the [ValuEdge privacy policy](https://valuedge.app/privacy).
+When you use a skill, Claude sends the tickers and questions needed for that request to ValuEdge over the connector you authorize. The portfolio checkup reads holdings from your own signed-in account. The plugin itself stores nothing. See the [ValuEdge privacy policy](https://valuedge.app/privacy).
 
 ## Disclaimer
 
@@ -63,4 +55,4 @@ Research and education only, not financial advice. Investing involves risk, incl
 
 ## Support
 
-[valuedge.app/contact](https://valuedge.app/contact) · [Terms](https://valuedge.app/terms) · [Privacy](https://valuedge.app/privacy)
+[Contact ValuEdge](https://valuedge.app/contact) · [Terms](https://valuedge.app/terms) · [Privacy](https://valuedge.app/privacy) · [Open your ValuEdge watchlist](https://valuedge.app/watchlist?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=watchlist)

@@ -9,7 +9,7 @@ Give the user a clear picture of what they own, where the risk sits, and what de
 
 ## Data source: ValuEdge
 
-Use the ValuEdge connector bundled with this plugin (`https://valuedge.app/mcp`) to read the user's own holdings after they sign in.
+Use the ValuEdge connector to read the user's own holdings after they sign in.
 
 - If connected: use `get_my_portfolio` and `analyze_my_portfolio`, plus `get_my_dividend_tracker` for income and `get_stock_valuation` for positions the user wants checked.
 - Without a connection, compute weights or concentration from positions and values the user explicitly provides, if sufficient. Do not estimate missing exposures or forward holdings to ValuEdge. Offer connection once only if the user wants to load their saved portfolio or access data not supplied.
