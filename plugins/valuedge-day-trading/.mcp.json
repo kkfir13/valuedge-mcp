@@ -1,7 +1,7 @@
 {
-  "valuedge": {
+  "valuedge-technical-analysis": {
     "type": "http",
-    "url": "https://valuedge.app/mcp"
+    "url": "https://valuedge.app/mcp/technical-analysis"
   },
   "valuedge-market-data": {
     "type": "http",
