@@ -17,7 +17,7 @@
     {
       "name": "valuedge-day-trading",
       "source": "./plugins/valuedge-day-trading",
-      "description": "Day trading prep, position sizing, trading journal review and strategy backtests with ValuEdge.",
+      "description": "Build a U.S. stock watchlist for day trading, calculate position size, and review closed trades in ValuEdge.",
       "category": "finance"
     }
   ]
