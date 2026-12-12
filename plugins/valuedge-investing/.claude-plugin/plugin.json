@@ -1,7 +1,7 @@
 {
   "name": "valuedge-investing",
   "displayName": "Investing & Stock Research by ValuEdge",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
   "author": {
     "name": "ValuEdge",
@@ -28,7 +28,7 @@
     "portfolio analysis",
     "dividend investing"
   ],
-  "icon": "./assets/valuedge-icon.jpg",
+  "icon": "./.claude-plugin/icon.jpg",
   "documentationUrl": "https://valuedge.app/connect/stock-screener-mcp",
   "supportUrl": "https://valuedge.app/contact",
   "privacyPolicyUrl": "https://valuedge.app/privacy",

@@ -8,7 +8,7 @@
 | Repository | `https://github.com/kkfir13/valuedge-mcp` |
 | Branch | `main` |
 | Plugin folder | `plugins/valuedge-investing` |
-| Plugin version | `1.0.1` |
+| Plugin version | `1.0.2` |
 | Display name | Investing & Stock Research by ValuEdge |
 | Short description, if requested | Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist. |
 | Category, if requested | Financial services |
@@ -18,6 +18,8 @@
 | Terms | `https://valuedge.app/terms` |
 
 In the [Claude developer portal](https://claude.ai/directory/manage), use the organization that owns the published [ValuEdge connector](https://claude.ai/directory/valuedge). Pair the bundle to that connector if prompted. Its MCP configuration already references `https://valuedge.app/mcp`. The bundle README supplies the listing description.
+
+If the Source step shows a previous validation, select **Re-validate**. The report applies to the commit it checked. The manifest points to `.claude-plugin/icon.jpg` and includes the four listing URLs that Anthropic's directory reads.
 
 ## Reviewer prompts
 
