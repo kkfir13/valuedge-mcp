@@ -12,6 +12,18 @@ Research stock trading setups, calculate risk, test historical strategies, and r
 | "Compare my saved backtests and audit whether the evidence is comparable." | Reviews existing results without automatically running another simulation. |
 | "Help me draft a playbook and a weekly review checklist." | Produces a user-controlled plan and original educational exercises. |
 
+## Connected tool permissions
+
+The four ValuEdge connections expose tools that can send product feedback to ValuEdge. The Trading Journal & Backtesting connection also exposes tools that can save and edit account records, clear journal content, and permanently delete manually recorded transactions in ValuEdge. This section covers the full connector permissions, including tools the Trading Skills workflows do not call.
+
+- **Send feedback.** `send_feedback` on all four connections can send a product issue report or suggestion to the ValuEdge team. Sending requires the user's separate feedback permission for that connector and AI client, and any approval required by Claude. Feedback must omit personal or financial information, ticker symbols, credentials, prompts, and conversation transcripts. Opting in to automatic structured feedback is separate from permitting a report for one task. The Trading Skills workflows do not send feedback automatically.
+- **Add or import recorded transactions.** `record_my_portfolio_transaction` can add a BUY or SELL that already occurred to a manual ValuEdge portfolio. It can preview an attached transaction CSV, write the approved import with separate permission, or delete only the rows created by a specific import receipt after the user explicitly approves undo. The Trading Skills workflows direct imports to the ValuEdge website.
+- **Edit or clear ValuEdge records.** `edit_my_portfolio_transaction` can correct eligible manually recorded trades or save, replace, or clear journal annotations, reviews, and plans. Journal notes can refer to broker trades. Broker-synced transaction details are protected from edits. The Trading Playbook skill uses this tool only to save a plan after the user approves the exact content and has granted write permission.
+- **Permanently delete one manual transaction.** `remove_my_portfolio_transaction` can delete a specific manually recorded BUY or SELL from the user's ValuEdge portfolio after explicit confirmation and with write permission. It cannot delete imported or broker-synced transactions. The Trading Skills workflows do not call this tool.
+- **Prepare and save historical simulations.** `preview_backtest` can prepare a historical-data cache without saving a simulation. `discover_trading_strategies` can compute and cache a bounded historical research study. `run_backtest` runs the approved simulation and saves the result to the user's ValuEdge account. These tools do not place live orders.
+
+None of the four connections can use these actions to publish content, make payments, transfer funds, change access permissions, or place brokerage orders.
+
 ## 20 skills
 - **Trading workflow navigator** — Organizes multi-step stock trading research and education.
 - **Market regime analysis** — Explains market regime, breadth, benchmark direction and sector context using dated evidence.
