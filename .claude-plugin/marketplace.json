@@ -19,6 +19,12 @@
       "source": "./plugins/valuedge-day-trading",
       "description": "Build a U.S. stock watchlist for day trading, calculate position size, and review closed trades in ValuEdge.",
       "category": "finance"
+    },
+    {
+      "name": "valuedge-trading-skills",
+      "source": "./plugins/valuedge-trading-skills",
+      "description": "Research stock trading setups, calculate risk, test historical strategies, and review trading performance with ValuEdge.",
+      "category": "finance"
     }
   ]
 }

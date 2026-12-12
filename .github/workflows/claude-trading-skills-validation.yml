@@ -1,0 +1,36 @@
+name: Claude Trading Skills package validation
+on:
+  pull_request:
+    paths:
+      - 'plugins/valuedge-trading-skills/**'
+      - 'docs/claude-trading-skills/**'
+      - '.claude-plugin/marketplace.json'
+      - '.github/workflows/claude-trading-skills-validation.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'plugins/valuedge-trading-skills/**'
+      - 'docs/claude-trading-skills/**'
+      - '.claude-plugin/marketplace.json'
+      - '.github/workflows/claude-trading-skills-validation.yml'
+permissions:
+  contents: read
+jobs:
+  package-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node docs/claude-trading-skills/validate.mjs
+  public-catalog-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node docs/claude-trading-skills/catalog-check.mjs
