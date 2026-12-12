@@ -1,6 +1,6 @@
 ---
 name: investing-idea-screening
-description: Find investment ideas and stocks worth researching. Use when the user asks for stocks to invest in, undervalued stocks, value stocks, quality growth stocks, dividend stocks, stocks with a margin of safety, international or non-US stock ideas, or wants to screen the stock market by valuation, fundamentals, sector or country. Runs a bounded ValuEdge stock screen, explains why each result matches, and turns the list into a short research shortlist.
+description: Use a stock screener to find a shortlist of undervalued, profitable, growth or dividend stocks that match explicit filters. Use for multi-stock discovery; use stock research for a named company's valuation.
 ---
 
 # Investment idea screening
@@ -11,8 +11,8 @@ Turn a vague goal ("cheap quality stocks", "dividend payers in Europe") into a r
 
 This skill uses the ValuEdge screener from the connector bundled with this plugin (`https://valuedge.app/mcp`).
 
-- If ValuEdge is connected, run the screen with `screen_stocks`.
-- If not, say once: "To run a real screen with dated data, connect the ValuEdge connector (free account at valuedge.app/connect)." Then help the user define criteria, and do not list tickers as if they had been screened.
+- Use `screen_stocks` with supported criteria. State the proposed filters and, when the request is clear, run the screen without an extra question.
+- If the tool requires OAuth, offer the native ValuEdge connection once. If the user cannot or chooses not to connect, show the proposed criteria and say that the scan has not run.
 - If the user asks to use another connected source, use it.
 
 ## Workflow
@@ -37,12 +37,12 @@ ValuEdge's screener has modes with different coverage:
 - Independent US fundamental screening
 - Supported international markets (use the exact market code, for example `LSE` for London). Never substitute US stocks for an international request.
 
-Pick the mode that fits and send the user's supported filters as given. Fundamental and international modes may need an eligible plan; if the tool says so, explain the limit once and offer the screen the user can run.
+Match the live tool schema. For a first US valuation screen, use a supported preset when it satisfies the request. State which filters were applied and flag any unsupported criteria. If the requested screen has a plan or quota limit, keep any returned preview, explain the exact limit once and offer a supported alternative if available. Share the tool's plan-information link when asked how to get access.
 
 ### 3. Report honestly
 
 - Show only tickers the tool returned, with the metrics that made them match and the data date.
-- State the coverage and limits the tool returned. A bounded screen is not a full-market scan. If more results exist (`has_more`), say so and offer the next page.
+- Separate a valid zero-match result from lack of access, failed calls or missing coverage. State the coverage and limits the tool returned. A bounded screen is not a full-market scan. If more results exist (`has_more`), say so and offer the next page.
 - Never invent extra matches or rank them as "best stocks to buy".
 
 ### 4. Sanity-check the matches
@@ -51,7 +51,7 @@ Cheap screens attract trouble. For each candidate, flag any of these when the re
 
 ### 5. Build the shortlist
 
-From the results, suggest 3 to 5 names for deeper research, each with one line on why it stands out and one risk to check. Offer to run the `investing-stock-research` workflow on any of them, or to compare two of them side by side.
+From the results, suggest up to five names for deeper research, each with one line on why it stands out and one risk to check. Offer one follow-up that fits the result, such as comparing two names with `compare_stocks`. If the user wants to save one, ask them to choose and follow the save flow in `investing-stock-research`. A screen or comparison alone does not authorize a watchlist change.
 
 ## Guardrails
 
